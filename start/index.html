@@ -5,336 +5,134 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <title>Quorum · See your ad before you pay</title>
-<meta name="theme-color" content="#06070C">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306070C'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='42' text-anchor='middle' fill='%23ECEBF2'%3EQ%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Send your website and get a real video ad for your trade, free. Then from $199 a month, no contract.">
+<meta name="theme-color" content="#F4F1EA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232B3FE0'/%3E%3Ccircle cx='31' cy='30' r='14' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Cpath d='M38 37l10 10' stroke='%23fff' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#06070C;--panel:#0E1120;--panel2:#121628;--line:rgba(236,235,242,.09);--line2:rgba(236,235,242,.16);
-  --ink:#ECEBF2;--ink2:#A4A7BA;--muted:#6C7088;--lav:#AEB6FF;--lav2:#7F8BF5;--green:#3DDC84;
-  --serif:"Instrument Serif",Georgia,serif;--sans:Inter,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
-  --r:18px;--pad:22px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit}
-em{font-style:italic;color:var(--lav)}
-.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 var(--pad)}
-.k{font:500 11.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--lav)}
-.h1{font:400 clamp(50px,12.4vw,96px)/.95 var(--serif);letter-spacing:-.02em}
-.h2{font:400 clamp(38px,8.6vw,64px)/1 var(--serif);letter-spacing:-.015em;max-width:16ch}
-.sub{color:var(--ink2);font-size:17px;max-width:34em}
-.fine{font-size:13px;color:var(--muted)}
-section{padding:72px 0;border-top:1px solid var(--line)}
-section .k{display:block;margin-bottom:18px}
-section .sub{margin-top:18px}
-
-/* strip + nav */
-.strip{background:linear-gradient(90deg,rgba(127,139,245,.16),rgba(61,220,132,.12));text-align:center;padding:9px 16px;font:500 12.5px/1.35 var(--sans);color:var(--ink)}
-.strip b{color:var(--green);font-weight:600}
-.nav{position:sticky;top:0;z-index:20;background:rgba(6,7,12,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
-.mark{font:400 28px/1 var(--serif);text-decoration:none}
-
-/* buttons + form */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:15px 22px;font:600 15px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;background:var(--ink);color:var(--bg);transition:transform .2s,background .2s}
-.btn:hover{background:#fff;transform:translateY(-1px)}
-.btn.sm{padding:10px 15px;font-size:13px}
-.btn.big{width:100%;padding:19px 22px;font-size:16.5px}
-.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line2)}
-.form{margin-top:28px;display:grid;gap:10px;max-width:520px}
-.field{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line2);border-radius:14px;padding:4px 6px 4px 16px;transition:border-color .2s,box-shadow .2s}
-.field:focus-within{border-color:var(--lav2);box-shadow:0 0 0 4px rgba(127,139,245,.18)}
-.field span{font:400 13px/1 var(--mono);color:var(--muted)}
-.field input{flex:1;min-width:0;background:none;border:0;outline:0;color:var(--ink);font:400 16px/1 var(--sans);padding:15px 0}
-.form.err .field{border-color:#ff7a7a}
-.form .msg{font-size:13px;color:#ff9d9d;min-height:0}
-.reassure{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px}
-.reassure span{font-size:13.5px;color:var(--ink2);display:inline-flex;gap:7px;align-items:center}
-.reassure span::before{content:"";width:15px;height:15px;border-radius:50%;background:rgba(61,220,132,.16) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.4l2.6 2.4L12 5.4' fill='none' stroke='%233DDC84' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/11px no-repeat}
-
-/* hero */
-.hero{padding:40px 0 64px;border:0;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:-30% -40% auto;height:520px;background:radial-gradient(closest-side,rgba(127,139,245,.22),transparent);pointer-events:none}
-.hero .wrap{position:relative}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.chip{font:500 12px/1 var(--mono);letter-spacing:.06em;padding:9px 12px;border-radius:999px;border:1px solid var(--line2);color:var(--ink2);background:rgba(14,17,32,.6)}
-.chip i{font-style:normal;color:var(--green);margin-right:6px}
-.hero .sub{margin-top:22px}
-.price-line{margin-top:22px;font:400 30px/1.1 var(--serif)}
-.price-line b{font-weight:400;color:var(--lav)}
-.price-line small{display:block;font:400 13px/1.4 var(--sans);color:var(--muted);margin-top:6px}
-
-/* problems */
-.probs{display:grid;gap:12px;margin-top:34px}
-.prob{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:24px}
-.prob .n{font:500 12px/1 var(--mono);color:var(--muted)}
-.prob h3{font:400 28px/1.1 var(--serif);margin:14px 0 10px}
-.prob p{color:var(--ink2);font-size:15.5px}
-
-/* deliverables */
-.gets{display:grid;gap:14px;margin-top:34px}
-.get{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--r);padding:26px 24px}
-.get .tag{display:inline-block;font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--green);background:rgba(61,220,132,.1);border-radius:999px;padding:7px 10px}
-.get h3{font:400 30px/1.05 var(--serif);margin:18px 0 10px}
-.get p{color:var(--ink2);font-size:15.5px}
-.ticks{list-style:none;display:grid;gap:9px;margin-top:18px}
-.ticks li{display:flex;gap:10px;font-size:15px}
-.ticks li::before{content:"";flex:0 0 18px;height:18px;margin-top:3px;border-radius:50%;background:rgba(174,182,255,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.4l2.6 2.4L12 5.4' fill='none' stroke='%23AEB6FF' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
-.cta-band{margin-top:30px;display:grid;gap:10px;justify-items:center;text-align:center}
-
-/* compare */
-.cmp{margin-top:30px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
-.cmp .row{display:grid;grid-template-columns:1fr auto;gap:14px;padding:16px 20px;border-top:1px solid var(--line);align-items:baseline}
-.cmp .row:first-child{border-top:0}
-.cmp .row b{font-weight:500}
-.cmp .row small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
-.cmp .row span{font:400 14px/1 var(--mono);color:var(--ink2);white-space:nowrap}
-.cmp .row.us{background:rgba(127,139,245,.1)}
-.cmp .row.us span{color:var(--lav);font-size:16px}
-.src{margin-top:12px}
-
-/* proof */
-.film{margin-top:30px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line2);background:#000;aspect-ratio:16/9}
-.film video{display:block;width:100%;height:100%;object-fit:cover}
-.gap{margin-top:14px;border:1px dashed rgba(255,190,90,.5);border-radius:14px;padding:16px 18px;font:400 13px/1.5 var(--mono);color:#ffcf8a;background:rgba(255,190,90,.06)}
-
-/* timeline */
-.tl{list-style:none;margin-top:34px;position:relative;padding-left:30px}
-.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--lav2),var(--green))}
-.tl li{position:relative;padding-bottom:28px}
-.tl li:last-child{padding-bottom:0}
-.tl li::before{content:"";position:absolute;left:-30px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--lav)}
-.tl li:last-child::before{border-color:var(--green);background:var(--green)}
-.tl .d{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--lav)}
-.tl h3{font:400 26px/1.1 var(--serif);margin:8px 0 6px}
-.tl p{color:var(--ink2);font-size:15.5px}
-
-/* promise */
-.promise{margin-top:6px;background:radial-gradient(120% 90% at 0 0,rgba(61,220,132,.13),transparent 60%),var(--panel);border:1px solid rgba(61,220,132,.28);border-radius:22px;padding:30px 24px}
-.promise .big{font:400 64px/1 var(--serif);color:var(--green)}
-.promise h3{font:400 30px/1.1 var(--serif);margin:10px 0 12px}
-.promise p{color:var(--ink2)}
-
-/* pricing */
-.plans{display:grid;gap:14px;margin-top:34px}
-.plan{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px 24px;display:flex;flex-direction:column}
-.plan.main{border-color:rgba(174,182,255,.45);box-shadow:0 0 0 1px rgba(174,182,255,.15),0 30px 80px -30px rgba(127,139,245,.45)}
-.plan .nm{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
-.plan .pr{font:400 58px/1 var(--serif);margin-top:16px}
-.plan .pr small{font:400 15px/1 var(--sans);color:var(--muted);margin-left:4px}
-.plan .ds{color:var(--ink2);font-size:15px;margin-top:10px}
-.plan .ticks{margin:20px 0 24px}
-.plan .btn{margin-top:auto}
-.plans-note{margin-top:18px;text-align:center}
-
-/* how */
-.how{display:grid;gap:12px;margin-top:30px}
-.how div{display:flex;gap:14px;align-items:flex-start;border-top:1px solid var(--line);padding-top:16px}
-.how b{font:500 12px/1.9 var(--mono);color:var(--lav);flex:0 0 26px}
-.how p{color:var(--ink2);font-size:15.5px}
-.how p strong{color:var(--ink);font-weight:500}
-
-/* faq */
-.faq{margin-top:28px}
-.faq details{border-top:1px solid var(--line)}
-.faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;padding:20px 34px 20px 0;font:500 16.5px/1.35 var(--sans);position:relative}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:2px;top:16px;font:300 26px/1 var(--sans);color:var(--lav);transition:transform .25s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{color:var(--ink2);padding:0 0 20px;font-size:15.5px;max-width:40em}
-
-/* final + thanks */
-.final{text-align:left;background:radial-gradient(80% 70% at 50% 0,rgba(127,139,245,.2),transparent 70%)}
-.thanks{display:none;margin-top:28px;background:var(--panel);border:1px solid rgba(61,220,132,.35);border-radius:var(--r);padding:24px}
-.thanks h3{font:400 30px/1.1 var(--serif)}
-.thanks ol{margin:14px 0 0 18px;color:var(--ink2);display:grid;gap:8px;font-size:15.5px}
-.sent .form{display:none}
-.sent .thanks{display:block}
-footer{border-top:1px solid var(--line);padding:34px 0 110px;color:var(--muted);font-size:13px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}
-
-/* sticky phone CTA */
-.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:flex;gap:10px;align-items:center;justify-content:space-between;background:rgba(14,17,32,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line2);border-radius:999px;padding:8px 8px 8px 18px;transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
-.dock.on{transform:none}
-.dock span{font-size:13px;color:var(--ink2)}
-.dock span b{color:var(--ink);font-weight:600}
-
-@media (max-width:759px){
-  .hero .wrap{text-align:center}
-  .hero .chips,.hero .reassure{justify-content:center}
-  .hero .sub,.hero .form{margin-left:auto;margin-right:auto}
-}
-@media (min-width:760px){
-  :root{--pad:40px}
-  section{padding:110px 0}
-  .hero{padding:80px 0 100px}
-  .probs,.gets{grid-template-columns:repeat(3,1fr)}
-  .plans{grid-template-columns:repeat(3,1fr);align-items:stretch}
-  .how{grid-template-columns:1fr 1fr;column-gap:40px}
-  .form{grid-template-columns:1fr auto}
-  .form .btn.big{width:auto}
-  .cta-band{justify-items:start;text-align:left}
-  .dock{display:none}
-  footer{padding-bottom:34px}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-
-/* trade switcher */
-.tradebar{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:28px calc(var(--pad)*-1) 0;padding:0 var(--pad) 4px;-webkit-overflow-scrolling:touch}
-.tradebar::-webkit-scrollbar{display:none}
-.tbtn{flex:0 0 auto;font:500 14px/1 var(--sans);color:var(--ink2);background:var(--panel);border:1px solid var(--line2);border-radius:999px;padding:12px 16px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.tbtn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.preview{display:grid;gap:26px;margin-top:30px;align-items:center}
-.phone{position:relative;width:min(270px,72vw);aspect-ratio:9/16;margin:0 auto;border-radius:30px;border:1px solid var(--line2);overflow:hidden;background:#0b0d18;box-shadow:0 40px 90px -40px rgba(127,139,245,.55)}
-.phone .bg{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 100%,var(--tc,#7F8BF5) 0%,transparent 62%),linear-gradient(180deg,#151a33,#07080f);opacity:.9;transition:background .5s}
-.phone .bar{position:absolute;top:14px;left:14px;right:14px;display:flex;gap:4px}
-.phone .bar i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.22);overflow:hidden}
-.phone .bar i b{display:block;height:100%;width:0;background:#fff}
-.phone .bar i.on b{animation:fill 2.6s linear forwards}
-.phone .bar i.done b{width:100%}
-@keyframes fill{to{width:100%}}
-.phone .who{position:absolute;top:30px;left:14px;display:flex;gap:8px;align-items:center;font:600 12px/1.2 var(--sans)}
-.phone .who span{width:26px;height:26px;border-radius:50%;background:var(--tc,#7F8BF5);display:grid;place-items:center;font:500 13px/1 var(--serif);color:#fff}
-.phone .who small{display:block;font:400 10px/1.2 var(--sans);color:rgba(255,255,255,.6)}
-.phone .hook{color:#fff;position:absolute;left:18px;right:18px;top:38%;font:400 34px/1.02 var(--serif);letter-spacing:-.01em;transition:opacity .35s,transform .35s}
-.phone .hook.out{opacity:0;transform:translateY(10px)}
-.phone .cta{position:absolute;left:14px;right:14px;bottom:16px;background:#fff;color:#0b0d18;border-radius:10px;text-align:center;font:600 13px/1 var(--sans);padding:12px}
-.phone .tagx{position:absolute;right:12px;top:62px;font:500 9px/1 var(--mono);letter-spacing:.12em;color:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.3);border-radius:4px;padding:4px 6px}
-.pnote h3{font:400 30px/1.08 var(--serif);margin-bottom:12px}
-.pnote p{color:var(--ink2);font-size:15.5px}
-.pnote .best{margin-top:16px;border-left:2px solid var(--green);padding:4px 0 4px 14px;font-size:15px;color:var(--ink)}
-.pnote .best b{display:block;font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin-bottom:8px}
-
-/* estimator */
-.est{margin-top:30px;background:var(--panel);border:1px solid var(--line2);border-radius:22px;padding:24px}
-.est label{display:block;font:500 11.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin-bottom:12px}
-.est select{width:100%;appearance:none;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23A4A7BA' stroke-width='1.6'/%3E%3C/svg%3E") right 16px center/12px no-repeat;color:var(--ink);border:1px solid var(--line2);border-radius:12px;padding:14px 40px 14px 14px;font:400 16px/1 var(--sans)}
-.est .row2{margin-top:22px}
-.est .bud{display:flex;justify-content:space-between;align-items:baseline}
-.est .bud output{font:400 34px/1 var(--serif)}
-.est input[type=range]{width:100%;margin-top:14px;accent-color:var(--lav)}
-.est .out{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
-.est .cell{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px}
-.est .cell small{display:block;font:500 10.5px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.est .cell b{display:block;font:400 30px/1.1 var(--serif);margin-top:8px;font-weight:400}
-.est .cell.wide{grid-column:1/-1}
-.est .cell.hl b{color:var(--lav)}
-.est .why{margin-top:16px;font-size:14.5px;color:var(--ink2)}
-.est .src{margin-top:14px}
-.est .src a{color:var(--ink2)}
-@media (min-width:760px){
-  .tradebar{margin:32px 0 0;padding:0;flex-wrap:wrap}
-  .preview{grid-template-columns:300px 1fr;gap:56px}
-  .phone{width:300px;margin:0}
-  .est{padding:34px}
-  .est .out{grid-template-columns:repeat(4,1fr)}
-  .est .cell.wide{grid-column:auto}
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/q.css">
 </head>
 <body>
 
 <div class="strip">See your ad first. <b>Pay only if you want it running.</b></div>
 
-<header class="nav">
+<header class="nav" id="nav">
   <div class="wrap">
-    <a class="mark" href="/">Quorum</a>
+    <a class="logo" href="/" aria-label="Quorum home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#2B3FE0"/><circle cx="31" cy="30" r="14" fill="none" stroke="#fff" stroke-width="7"/><path d="M38 37l10 10" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>
+      Quorum
+    </a>
     <a class="btn sm" href="#start">Get my free ad</a>
   </div>
 </header>
 
 <main id="top">
 
-<!-- 1. HERO: offer headline, chips, subhead, price, form, reassurance -->
 <section class="hero">
   <div class="wrap">
-    <h1 class="h1">Facebook ads for your <span data-tnoun>trade</span>, <em>made before you pay.</em></h1>
-    <div class="chips">
-      <span class="chip"><i>●</i>Video ads</span>
-      <span class="chip"><i>●</i>Checked by a person</span>
-      <span class="chip"><i>●</i>On your own account</span>
+    <div class="hero-copy">
+      <h1>Facebook ads for your <span data-tnoun>trade</span>, made before you pay.</h1>
+      <p class="lead">Send your website. We make a real 15-second video ad from your own photos and services and email it to you. Like it? We run ads like it every month. If not, keep it anyway.</p>
+      <p class="price-line">Then from <b data-price="starter">$199</b> a month. No setup fee, no contract, ad spend on your own card.</p>
+      <form class="js-form" novalidate>
+        <input name="trade" type="hidden" value="">
+        <div class="field-row">
+          <label class="field"><span>www.</span><input name="site" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" aria-label="Your website" spellcheck="false"></label>
+          <button class="btn" type="submit">Make my free ad</button>
+        </div>
+        <p class="msg" role="alert"></p>
+        <div class="form-fine">
+          <span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>No call needed</span>
+          <span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>No card</span>
+          <span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Yours to keep</span>
+        </div>
+      </form>
+      <div class="thanks" role="status"></div>
     </div>
-    <p class="sub">Send your website. We make a real 15-second video ad from your own photos and services and email it to you. If you like it, we run ads like it every month. If not, keep it anyway.</p>
-    <p class="price-line">Then from <b data-price="starter">$199</b> a month<small>No setup fee. No contract. Ad spend goes on your own card.</small></p>
-    <form class="form js-form" novalidate>
-      <label class="field"><span>www.</span><input name="trade" type="hidden" value=""><input name="site" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" aria-label="Your website"></label>
-      <button class="btn big" type="submit">Make my free ad</button>
-      <p class="msg" role="alert"></p>
-    </form>
-    <div class="thanks" role="status"></div>
-    <div class="reassure"><span>No call needed</span><span>No card</span><span>Yours to keep</span></div>
-  </div>
-</section>
 
-<!-- 1b. PICK YOUR TRADE: switches the page to their trade and shows example hooks -->
-<section id="trade">
-  <div class="wrap">
-    <span class="k">Pick your trade</span>
-    <h2 class="h2">See what your ad <em>could open with.</em></h2>
-    <div class="tradebar" role="group" aria-label="Your trade">
-      <button class="tbtn" type="button" data-t="hvac" aria-pressed="true">HVAC</button>
-      <button class="tbtn" type="button" data-t="plumbing" aria-pressed="false">Plumbing</button>
-      <button class="tbtn" type="button" data-t="roofing" aria-pressed="false">Roofing</button>
-      <button class="tbtn" type="button" data-t="electrical" aria-pressed="false">Electrical</button>
-      <button class="tbtn" type="button" data-t="landscaping" aria-pressed="false">Landscaping</button>
-    </div>
-    <div class="preview">
-      <div class="phone" aria-hidden="true">
-        <div class="bg"></div>
-        <div class="bar"><i><b></b></i><i><b></b></i><i><b></b></i></div>
-        <div class="who"><span>Y</span><div>Your Company<small>Sponsored</small></div></div>
-        <div class="tagx">EXAMPLE</div>
-        <div class="hook"></div>
-        <div class="cta">Call now</div>
+    <div id="trade">
+      <div class="tradebar" role="group" aria-label="Pick your trade">
+        <button class="tbtn" type="button" data-t="hvac" aria-pressed="true">HVAC</button>
+        <button class="tbtn" type="button" data-t="plumbing" aria-pressed="false">Plumbing</button>
+        <button class="tbtn" type="button" data-t="roofing" aria-pressed="false">Roofing</button>
+        <button class="tbtn" type="button" data-t="electrical" aria-pressed="false">Electrical</button>
+        <button class="tbtn" type="button" data-t="landscaping" aria-pressed="false">Landscaping</button>
       </div>
-      <div class="pnote">
-        <h3 data-tline></h3>
-        <p>These are example openers. Your real ad uses your own photos, services and town, and we only say what your website already says.</p>
-        <div class="best"><b>Where Facebook pays off for you</b><span data-tbest></span></div>
+      <div class="stage story">
+        <div class="story-phone" aria-hidden="true">
+          <div class="scr">
+            <img class="bgimg" src="../assets/scene.svg" alt="" width="400" height="480">
+            <div class="prog"><i><b></b></i><i><b></b></i><i><b></b></i></div>
+            <div class="who"><span>Y</span><div>Your Company<small>Sponsored</small></div></div>
+            <span class="tag-ex">Example</span>
+            <div class="hook"></div>
+            <div class="scta">Call now</div>
+          </div>
+        </div>
+        <div class="stamp on-phone" aria-hidden="true">Approved<small>Checked by a person</small></div>
+        <div class="pop best">
+          <span class="ic b"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 14l4-4 3 3 5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><b data-tline></b><small data-tbest></small></div>
+        </div>
+      </div>
+      <p class="fine" style="text-align:center;margin-top:14px">Example openers. Your real ad uses your own photos, services and town, and only says what your website says.</p>
+    </div>
+  </div>
+</section>
+
+<section class="factbar" aria-label="The offer at a glance">
+  <div class="wrap">
+    <div><b>$0</b><span>Your first ad, yours to keep</span></div>
+    <div><b data-price="starter-mo">$199/mo</b><span>After that, if you want it running</span></div>
+    <div><b>7 days</b><span>From your OK to live, or month one back</span></div>
+    <div><b>0</b><span>Contracts or setup fees</span></div>
+  </div>
+</section>
+
+<section class="band stone">
+  <div class="wrap">
+    <div class="head">
+      <h2>Three things stop most trades from running ads.</h2>
+    </div>
+    <div class="cards3">
+      <div class="card">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v4l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <h3>No hours left for it</h3>
+        <p>You're on a job all day. Writing ads, picking audiences and checking numbers at night doesn't happen, so the page sits quiet.</p>
+      </div>
+      <div class="card">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M16 7.5c-.8-1-2.2-1.5-4-1.5-2.2 0-3.8 1.1-3.8 2.8 0 4 7.8 2.2 7.8 6.4 0 1.8-1.7 2.8-4 2.8-1.9 0-3.4-.6-4.2-1.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <h3>Agencies priced for bigger shops</h3>
+        <p>Most managed ads start around $1,500 a month plus a setup fee. That's a lot of service calls before you break even.</p>
+      </div>
+      <div class="card">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2.8" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+        <h3>You can't see the work first</h3>
+        <p>Usually you pay, wait a week, then find out what your ads look like. If you don't like them, you've already spent.</p>
       </div>
     </div>
+    <div class="cta-row"><a class="btn" href="#start">Make my free ad</a><span class="fine">Takes 10 seconds. Just your website.</span></div>
   </div>
 </section>
 
-<!-- 2. THREE PROBLEMS -->
-<section>
+<section class="band">
   <div class="wrap">
-    <span class="k">Why ads stall for trades</span>
-    <h2 class="h2">Three things get in the way.</h2>
-    <div class="probs">
-      <div class="prob"><span class="n">01</span><h3>No hours left for it</h3><p>You're on a job all day. Writing ads, picking audiences and checking numbers at night doesn't happen, so the page sits quiet.</p></div>
-      <div class="prob"><span class="n">02</span><h3>Agencies priced for bigger shops</h3><p>Most managed ads start around $1,500 a month plus a setup fee. That's a lot of service calls before you break even.</p></div>
-      <div class="prob"><span class="n">03</span><h3>You can't see the work first</h3><p>Usually you pay, wait a week, then find out what your ads look like. If you don't like them, you've already spent.</p></div>
+    <div class="head">
+      <h2>The ads, done. You just approve.</h2>
     </div>
-    <div class="cta-band"><a class="btn" href="#start">Make my free ad</a><span class="fine">Takes 10 seconds. Just your website.</span></div>
-  </div>
-</section>
-
-<!-- 3. WHAT YOU GET -->
-<section>
-  <div class="wrap">
-    <span class="k">What you get</span>
-    <h2 class="h2">The ads, done. <em>You just approve.</em></h2>
-    <div class="gets">
-      <div class="get">
-        <span class="tag">Made for you</span>
+    <div class="cards3">
+      <div class="card">
         <h3>Video ads from your business</h3>
         <p>Built from your own site, photos and services. Not stock footage.</p>
-        <ul class="ticks"><li>Fresh ads every month</li><li>Hooks written for your trade and town</li><li>Sized for Facebook and Instagram</li></ul>
+        <ul class="ticks"><li>Fresh ads every month</li><li>Openers written for your trade and town</li><li>Sized for Facebook and Instagram</li></ul>
       </div>
-      <div class="get">
-        <span class="tag">Checked</span>
-        <h3>A person reviews every ad</h3>
-        <p>Eight AI agents do the research, writing, building and reporting. A person checks all of it before any money is spent.</p>
-        <ul class="ticks"><li>Nothing runs without your OK</li><li>Budget paced so it doesn't run out early</li><li>Plain-English report every week</li></ul>
+      <div class="card">
+        <h3>A person checks every ad</h3>
+        <p>Software does the research, writing, building and reporting. A person checks all of it before any money is spent.</p>
+        <ul class="ticks"><li>Nothing runs without your OK</li><li>Budget paced so it lasts the month</li><li>Plain-English report every week</li></ul>
       </div>
-      <div class="get">
-        <span class="tag">Yours</span>
+      <div class="card">
         <h3>Your account, your spend</h3>
         <p>Ads run on your own Facebook page and ad account. You pay Meta directly, so there's no markup.</p>
         <ul class="ticks"><li>You set the daily budget</li><li>Leave any month and keep everything</li><li>Cancel by email</li></ul>
@@ -343,144 +141,139 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-bet
   </div>
 </section>
 
-<!-- 4. HONEST COMPARISON (in place of an inflated value stack) -->
-<section>
+<section class="band stone">
   <div class="wrap">
-    <span class="k">What it costs elsewhere</span>
-    <h2 class="h2">Same job, <em>smaller bill.</em></h2>
+    <div class="head">
+      <h2>Same job, smaller bill.</h2>
+      <p class="lead">Typical published prices for managed Meta ads and ad tools in 2026. Ad spend is extra in every case.</p>
+    </div>
     <div class="cmp">
-      <div class="row"><div><b>Local ad agency</b><small>Plus a $500–$2,000 setup fee</small></div><span>$1,500–3,000/mo</span></div>
-      <div class="row"><div><b>Freelance media buyer</b><small>Creative often extra</small></div><span>$500–1,500/mo</span></div>
-      <div class="row"><div><b>Do-it-yourself AI tool</b><small>Plus your evenings</small></div><span>$40–100/mo</span></div>
-      <div class="row us"><div><b>Quorum Starter</b><small>Ads made, checked and run for you</small></div><span data-price="starter-mo">$199/mo</span></div>
+      <div class="row wide"><div class="nm"><b>Local ad agency</b><small>Plus a $500–2,000 setup fee</small></div><div class="bar" style="--w:100%"><i style="width:100%"></i><span>$1,500–3,000/mo</span></div></div>
+      <div class="row"><div class="nm"><b>Freelance media buyer</b><small>Creative often extra</small></div><div class="bar" style="--w:50%"><i style="width:50%"></i><span>$500–1,500/mo</span></div></div>
+      <div class="row us"><div class="nm"><b>Quorum Starter</b><small>Ads made, checked and run</small></div><div class="bar" style="--w:6.6%"><i style="width:6.6%"></i><span data-price="starter-mo">$199/mo</span></div></div>
+      <div class="row"><div class="nm"><b>Do-it-yourself AI tool</b><small>Plus your evenings</small></div><div class="bar" style="--w:3.3%"><i style="width:3.3%"></i><span>$40–100/mo</span></div></div>
     </div>
-    <p class="fine src">Typical published price ranges for managed Meta ads and ad tools, 2026. Ad spend is separate in every case.</p>
   </div>
 </section>
 
-<!-- 4b. HONEST ESTIMATE -->
-<section id="estimate">
+<section class="band" id="estimate">
   <div class="wrap">
-    <span class="k">Run the numbers</span>
-    <h2 class="h2">What a budget usually buys, <em>honestly.</em></h2>
-    <p class="sub">Published 2026 cost-per-lead ranges for your trade, turned into a monthly range. It's an estimate, not a promise: your town, season and offer move it.</p>
-    <div class="est">
-      <label for="estTrade">Your trade</label>
-      <select id="estTrade">
-        <option value="hvac">HVAC (repairs and service)</option>
-        <option value="hvacInstall">HVAC (new systems)</option>
-        <option value="plumbing">Plumbing</option>
-        <option value="roofing">Roofing</option>
-        <option value="electrical">Electrical</option>
-        <option value="landscaping">Landscaping</option>
-      </select>
-      <div class="row2">
-        <div class="bud"><label for="estBud" style="margin:0">Daily ad budget</label><output id="estBudOut">$15/day</output></div>
+    <div class="head">
+      <h2>What a budget usually buys.</h2>
+      <p class="lead">Published 2026 cost-per-lead ranges for your trade, turned into a monthly range. It's an estimate, not a promise: your town, season and offer move it.</p>
+    </div>
+    <div class="est" style="background:var(--stone)">
+      <div>
+        <label for="estTrade">Your trade</label>
+        <select id="estTrade">
+          <option value="hvac">HVAC (repairs and service)</option>
+          <option value="hvacInstall">HVAC (new systems)</option>
+          <option value="plumbing">Plumbing</option>
+          <option value="roofing">Roofing</option>
+          <option value="electrical">Electrical</option>
+          <option value="landscaping">Landscaping</option>
+        </select>
+        <div class="bud"><label for="estBud" style="margin:0">Daily ad budget</label><output id="estBudOut" for="estBud">$15/day</output></div>
         <input id="estBud" type="range" min="10" max="60" step="5" value="15">
+        <p class="why" id="oWhy"></p>
       </div>
-      <div class="out">
-        <div class="cell"><small>Ad spend / month</small><b id="oSpend"></b></div>
-        <div class="cell hl"><small>Likely leads / month</small><b id="oLeads"></b></div>
-        <div class="cell"><small>Cost per lead</small><b id="oCpl"></b></div>
-        <div class="cell"><small>All-in / month with Starter</small><b id="oAll"></b></div>
+      <div>
+        <div class="est-out">
+          <div class="cell"><small>Ad spend a month</small><b id="oSpend"></b></div>
+          <div class="cell hl"><small>Likely leads a month</small><b id="oLeads"></b></div>
+          <div class="cell"><small>Cost per lead</small><b id="oCpl"></b></div>
+          <div class="cell"><small>All-in a month with Starter</small><b id="oAll"></b></div>
+        </div>
+        <p class="fine src">Cost-per-lead ranges from <a href="https://bluegridmedia.com/meta-ads-statistics-home-service-contractors" target="_blank" rel="noopener">Bluegrid Media's 2026 trade benchmarks</a> (multiple sources incl. LocaliQ). A lead is someone asking for a quote, not a booked job.</p>
       </div>
-      <p class="why" id="oWhy"></p>
-      <p class="fine src">Cost-per-lead ranges from <a href="https://bluegridmedia.com/meta-ads-statistics-home-service-contractors" target="_blank" rel="noopener">Bluegrid Media's 2026 trade benchmarks</a> (multiple sources incl. LocaliQ). A lead is someone asking for a quote, not a booked job.</p>
     </div>
   </div>
 </section>
 
-<!-- 5. PROOF -->
-<section>
-  <div class="wrap">
-    <span class="k">See how it works</span>
-    <h2 class="h2">Brief in. <em>Campaign out.</em></h2>
-    <div class="film"><video src="../assets/quorum.mp4" poster="../assets/quorum.jpg" muted playsinline loop controls preload="metadata"></video></div>
+<section class="band deep">
+  <div class="wrap split">
+    <div>
+      <h2>Software does the work. A person signs off.</h2>
+      <div class="agents">
+        <p><strong>Research.</strong> Reads your site, reviews and local competitors.</p>
+        <p><strong>Openers.</strong> Written the way your customers talk.</p>
+        <p><strong>Creative.</strong> Video and image ads from your photos.</p>
+        <p><strong>Audiences.</strong> Homeowners in your service area.</p>
+        <p><strong>Build.</strong> The campaign, set up on your ad account.</p>
+        <p><strong>Pacing.</strong> Spend watched so the budget lasts.</p>
+        <p><strong>Testing.</strong> Tired ads swapped for fresh ones.</p>
+        <p><strong>Reports.</strong> A short weekly summary in plain English.</p>
+      </div>
+    </div>
+    <div>
+      <div class="film"><video src="../assets/quorum.mp4" poster="../assets/quorum.jpg" muted playsinline loop controls preload="metadata" aria-label="A 27-second tour of how Quorum builds a campaign"></video></div>
+      <p class="film-cap">A 27-second tour of how a campaign gets built.</p>
+    </div>
   </div>
 </section>
 
-<!-- 6. TIMELINE AFTER YOU SAY YES -->
-<section>
+<section class="band">
   <div class="wrap">
-    <span class="k">What happens next</span>
-    <h2 class="h2">From your website to <em>live ads in a week.</em></h2>
+    <div class="head">
+      <h2>From your website to live ads in a week.</h2>
+    </div>
     <ol class="tl">
-      <li><span class="d">Today</span><h3>Send your website</h3><p>That's all we need to start. We make your sample ad from what's already there.</p></li>
+      <li><span class="d">Today</span><h3>Send your website</h3><p>That's all we need. We make your sample from what's already there.</p></li>
       <li><span class="d">Your inbox</span><h3>Your free ad arrives</h3><p>A finished 15-second video. Watch it, share it, keep it.</p></li>
-      <li><span class="d">Day 1</span><h3>Say yes and pick a plan</h3><p>Reply to the email or book 15 minutes. We ask for your service area, best jobs and photos.</p></li>
-      <li><span class="d">Day 3</span><h3>Approve your ads</h3><p>You see every ad exactly as it'll appear. Approve, change or cut any of them.</p></li>
-      <li><span class="d">Day 7</span><h3>Your ads go live</h3><p>Running on your account at your budget. Weekly report from then on.</p></li>
+      <li><span class="d">Day 1</span><h3>Say yes, pick a plan</h3><p>Reply to the email or book 15 minutes. We ask for your area, best jobs and photos.</p></li>
+      <li><span class="d">Day 3</span><h3>Approve your ads</h3><p>See every ad exactly as it will appear. Approve, change or cut any of them.</p></li>
+      <li><span class="d">Day 7</span><h3>Your ads go live</h3><p>On your account at your budget, with a weekly report from then on.</p></li>
     </ol>
-  </div>
-</section>
-
-<!-- 7. PROMISE (delivery, not results) -->
-<section>
-  <div class="wrap">
-    <div class="promise">
+    <div class="promise" style="margin-top:clamp(48px,6vw,72px)">
       <div class="big">7 days</div>
-      <h3>Live in a week, or your first month back.</h3>
-      <p>If your ads aren't running within 7 days of your approval, we refund your first month in full. We promise the work, not a lead count. Anyone guaranteeing you a number of leads is guessing.</p>
+      <div>
+        <h2>Live in a week, or your first month back.</h2>
+        <p>If your ads aren't running within 7 days of your approval, we refund your first month in full. We promise the work, not a lead count. Anyone guaranteeing you a number of leads is guessing.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- 8. PRICING -->
-<section id="pricing">
+<section class="band stone" id="pricing">
   <div class="wrap">
-    <span class="k">Pricing</span>
-    <h2 class="h2">Start free. <em>Stay if it works.</em></h2>
+    <div class="head c">
+      <h2>Start free. Stay if it works.</h2>
+      <p class="lead">Month to month. No setup fee, no contract.</p>
+    </div>
     <div class="plans">
-      <div class="plan">
-        <span class="nm">Free sample</span>
+      <article class="plan">
+        <h3>Free sample</h3>
         <div class="pr">$0</div>
         <p class="ds">See it before you spend anything.</p>
         <ul class="ticks"><li>One 15-second video ad</li><li>Made from your website</li><li>Yours to keep</li></ul>
         <a class="btn ghost" href="#start">Make my free ad</a>
-      </div>
-      <div class="plan main">
-        <span class="nm">Starter</span>
-        <div class="pr"><span data-price="starter">$199</span><small>/month</small></div>
+      </article>
+      <article class="plan main">
+        <span class="pill">Most shops start here</span>
+        <h3>Starter</h3>
+        <div class="pr"><span data-price="starter">$199</span><small>/ month</small></div>
         <p class="ds">One service, one area, run properly.</p>
         <ul class="ticks"><li>1 campaign</li><li>4 fresh ads a month, video included</li><li>Every ad checked by a person</li><li>You approve before launch</li><li>Weekly report</li></ul>
-        <a class="btn" href="#start">Start with a free ad</a>
-      </div>
-      <div class="plan">
-        <span class="nm">Growth</span>
-        <div class="pr"><span data-price="growth">$500</span><small>/month</small></div>
+        <a class="btn white" href="#start">Start with a free ad</a>
+      </article>
+      <article class="plan">
+        <h3>Growth</h3>
+        <div class="pr"><span data-price="growth">$500</span><small>/ month</small></div>
         <p class="ds">More services, more towns, more ads.</p>
         <ul class="ticks"><li>Up to 3 campaigns</li><li>8 fresh ads a month</li><li>Retargeting people who visited</li><li>Monthly 15-minute call</li><li>Everything in Starter</li></ul>
         <a class="btn ghost" href="#start">Start with a free ad</a>
-      </div>
+      </article>
     </div>
-    <p class="fine plans-note">No setup fee. No contract. Ad spend paid to Meta on your card, usually $10–20 a day to start.</p>
+    <p class="fine plans-note">Ad spend is paid to Meta on your own card, usually $10–20 a day to start.</p>
   </div>
 </section>
 
-<!-- 9. HOW IT'S RUN (in place of a founder note; no name on Quorum materials) -->
-<section>
-  <div class="wrap">
-    <span class="k">How Quorum runs</span>
-    <h2 class="h2">Eight agents do the work. <em>A person signs off.</em></h2>
-    <div class="how">
-      <div><b>01</b><p><strong>Research.</strong> Reads your site, reviews and local competitors.</p></div>
-      <div><b>02</b><p><strong>Hooks.</strong> Writes openers in the way your customers talk.</p></div>
-      <div><b>03</b><p><strong>Creative.</strong> Builds video and image ads from your photos.</p></div>
-      <div><b>04</b><p><strong>Audiences.</strong> Targets homeowners in your service area.</p></div>
-      <div><b>05</b><p><strong>Build.</strong> Sets up the campaign on your ad account.</p></div>
-      <div><b>06</b><p><strong>Pacing.</strong> Watches spend so the budget lasts the month.</p></div>
-      <div><b>07</b><p><strong>Testing.</strong> Swaps tired ads for fresh ones.</p></div>
-      <div><b>08</b><p><strong>Reports.</strong> Sends a short weekly summary in plain English.</p></div>
+<section class="band">
+  <div class="wrap faq-grid">
+    <div class="head" style="margin:0">
+      <h2>What owners ask first.</h2>
     </div>
-  </div>
-</section>
-
-<!-- 10. FAQ -->
-<section>
-  <div class="wrap">
-    <span class="k">Questions</span>
-    <h2 class="h2">What owners ask first.</h2>
-    <div class="faq">
+    <div class="qs">
       <details><summary>Do I have to get on a call?</summary><p>No. You can do the whole thing by email. If you'd rather talk, a 15-minute call is there.</p></details>
       <details><summary>Is there a contract or setup fee?</summary><p>Neither. It's month to month and you cancel by replying to any email.</p></details>
       <details><summary>Do I pay for the ads too?</summary><p>Yes, but directly to Meta on your own card. Most trades start around $10–20 a day. We never mark it up or hold it.</p></details>
@@ -492,29 +285,43 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-bet
   </div>
 </section>
 
-<!-- 11. FINAL CTA + THANK-YOU STATE -->
-<section class="final" id="start">
-  <div class="wrap">
-    <span class="k">Your free ad</span>
-    <h2 class="h2">Send your website. <em>See your ad.</em></h2>
-    <p class="sub">We'll email you a finished 15-second video built from your business. No call, no card.</p>
-    <form class="form js-form" novalidate>
-      <label class="field"><span>www.</span><input name="trade" type="hidden" value=""><input name="site" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" aria-label="Your website"></label>
-      <label class="field"><span>@</span><input name="email" type="email" autocomplete="email" placeholder="you@yourbusiness.com" aria-label="Your email"></label>
-      <button class="btn big" type="submit">Make my free ad</button>
-      <p class="msg" role="alert"></p>
-    </form>
-    <div class="thanks" role="status"></div>
+<section class="wallhero night" id="start">
+  <div class="wall" aria-hidden="true"></div>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="inner">
+    <h2>Send your website. See your ad.</h2>
+    <p class="lead">We'll email you a finished 15-second video built from your business. No call, no card.</p>
+    <div style="width:min(480px,100%)">
+      <form class="js-form field-stack" novalidate>
+        <input name="trade" type="hidden" value="">
+        <label class="field"><span>www.</span><input name="site" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" aria-label="Your website" spellcheck="false"></label>
+        <label class="field"><span>@</span><input name="email" type="email" autocomplete="email" placeholder="you@yourbusiness.com" aria-label="Your email"></label>
+        <button class="btn" type="submit">Make my free ad</button>
+        <p class="msg" role="alert" style="margin:0;color:#FFC9C2"></p>
+      </form>
+      <div class="thanks" role="status" style="text-align:left"></div>
+    </div>
   </div>
 </section>
 
 </main>
 
-<footer><div class="wrap"><span>© 2026 Quorum</span><a href="/">quorumads.com</a><a href="mailto:hello@quorumads.com">hello@quorumads.com</a></div></footer>
+<footer class="foot" style="margin-top:0">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Quorum home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#2B3FE0"/><circle cx="31" cy="30" r="14" fill="none" stroke="#fff" stroke-width="7"/><path d="M38 37l10 10" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>
+      Quorum
+    </a>
+    <nav aria-label="Footer"><a href="/">quorumads.com</a><a href="mailto:hello@quorumads.com">hello@quorumads.com</a></nav>
+    <p class="fine">© 2026 Quorum. Example ads on this page are illustrations, not real businesses.</p>
+  </div>
+</footer>
 
 <div class="dock" id="dock"><span>Free ad, then <b data-price="starter-mo">$199/mo</b></span><a class="btn sm" href="#start">Get my ad</a></div>
 
+<script src="../assets/wall.js" defer></script>
 <script>
+{
 /* One place to change prices. */
 const PRICES = { starter: 199, growth: 500 };
 document.querySelectorAll("[data-price]").forEach(el => {
@@ -524,33 +331,32 @@ document.querySelectorAll("[data-price]").forEach(el => {
   if (k === "starter-mo") el.textContent = "$" + PRICES.starter + "/mo";
 });
 
-
-/* Trade data: example hooks (ours, generic), where Meta pays off, and published CPL ranges. */
+/* Trade data: example openers (ours, generic), where Meta pays off, and published CPL ranges. */
 const TRADES = {
-  hvac:        { noun:"HVAC company", line:"HVAC: replacements win on Facebook.", color:"#E0574F",
+  hvac:        { noun:"HVAC company", line:"HVAC: replacements win on Facebook.", color:"#D9480F",
                  hooks:["How old is your furnace, really?","See what a new system costs before anyone visits.","Shop for AC now, not in July."],
                  best:"New systems and replacements. People plan those, and a $4,000+ job covers months of ads. Emergency repairs usually come from Google." },
-  plumbing:    { noun:"plumbing company", line:"Plumbing: sell the planned jobs.", color:"#3C8DDE",
+  plumbing:    { noun:"plumbing company", line:"Plumbing: sell the planned jobs.", color:"#1C6DD0",
                  hooks:["Water heater over 10 years old?","Know the price before anyone touches a pipe.","That slow drain is telling you something."],
                  best:"Water heaters, repipes and sewer lines. Emergency drain calls rarely pay back on Facebook; Google does those better." },
-  roofing:     { noun:"roofing company", line:"Roofing: the age of the roof is the hook.", color:"#D98B3A",
+  roofing:     { noun:"roofing company", line:"Roofing: the roof's age is the hook.", color:"#B4541C",
                  hooks:["Is your roof older than your car?","A new roof without waiting for a storm.","See your roof price before the sales visit."],
                  best:"Retail replacements. One $8,000+ roof can cover many months of ads, even with lower close rates." },
-  electrical:  { noun:"electrical company", line:"Electrical: upgrades, not outlets.", color:"#E2C044",
+  electrical:  { noun:"electrical company", line:"Electrical: upgrades, not outlets.", color:"#9A6B00",
                  hooks:["Breaker trips every time the microwave runs?","Is your panel older than you are?","EV charger at home, done properly."],
                  best:"Panel upgrades, EV chargers and generators. Small service calls are cheaper to win from Google." },
-  landscaping: { noun:"landscaping company", line:"Landscaping: before and after sells.", color:"#3DBE6E",
+  landscaping: { noun:"landscaping company", line:"Landscaping: before and after sells.", color:"#1F7A45",
                  hooks:["Your yard, before and after.","Spring books up fast. Get on the list.","One flat price for the whole season."],
                  best:"Seasonal contracts and big installs. Before-and-after photos are the strongest ads in this trade." }
 };
 const CPL = { hvac:[30,75], hvacInstall:[40,120], plumbing:[40,80], roofing:[50,150], electrical:[35,70], landscaping:[25,60] };
 
-const phone = document.querySelector(".phone"), hookEl = phone.querySelector(".hook"), bars = [...phone.querySelectorAll(".bar i")];
+const phone = document.querySelector(".story-phone"), hookEl = phone.querySelector(".hook"), bars = [...phone.querySelectorAll(".prog i")];
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 let cur = "hvac", hi = 0, timer = null;
 function showHook(i){
   const hs = TRADES[cur].hooks; hi = i % hs.length;
-  bars.forEach((b,j)=>{ b.className = j<hi ? "done" : j===hi ? "" : ""; });
+  bars.forEach((b,j)=>{ b.className = j<hi ? "done" : ""; });
   hookEl.classList.add("out");
   setTimeout(()=>{ hookEl.textContent = hs[hi]; hookEl.classList.remove("out"); void bars[hi].offsetWidth; bars[hi].className = reduce ? "done" : "on"; }, reduce ? 0 : 300);
 }
@@ -563,7 +369,7 @@ function setTrade(t, fromSelect){
   document.querySelector("[data-tbest]").textContent = d.best;
   phone.style.setProperty("--tc", d.color);
   document.querySelectorAll('input[name="trade"]').forEach(i=>i.value = d.noun);
-  if (!fromSelect) { const sel = document.getElementById("estTrade"); sel.value = t; estimate(); }
+  if (!fromSelect) { document.getElementById("estTrade").value = t; estimate(); }
   cycle();
 }
 document.querySelectorAll(".tbtn").forEach(b=>b.addEventListener("click", ()=>setTrade(b.dataset.t)));
@@ -584,7 +390,8 @@ function estimate(){
 }
 document.getElementById("estTrade").addEventListener("change", e=>{ const t = e.target.value; if (TRADES[t]) setTrade(t, true); else if (t==="hvacInstall") setTrade("hvac", true); estimate(); });
 document.getElementById("estBud").addEventListener("input", estimate);
-new IntersectionObserver(([e])=>{ if (!e.isIntersecting) { clearInterval(timer); timer = null; } else if (!timer) cycle(); }).observe(phone);
+const pio = new IntersectionObserver(([e])=>{ if (!e.isIntersecting) { clearInterval(timer); timer = null; } else if (!timer) cycle(); });
+pio.observe(phone);
 const qt = new URLSearchParams(location.search).get("t");
 setTrade(TRADES[qt] ? qt : "hvac");
 estimate();
@@ -596,6 +403,7 @@ const THANKS = `<h3>Almost there. Hit send in your email app.</h3>
 <li>A person checks the finished ad.</li>
 <li>It lands in your inbox. Reply if you'd like ads like it running.</li></ol>`;
 document.querySelectorAll(".js-form").forEach(form => {
+  form.addEventListener("input", () => { form.classList.remove("err"); form.querySelector(".msg").textContent = ""; });
   form.addEventListener("submit", e => {
     e.preventDefault();
     const data = Object.fromEntries(new FormData(form));
@@ -615,16 +423,22 @@ document.querySelectorAll(".js-form").forEach(form => {
   });
 });
 
-/* Sticky phone CTA after the hero, hidden near the final form. */
+/* Nav border, sticky phone CTA after the hero, hidden near the final form. */
+const nav = document.getElementById("nav");
+addEventListener("scroll", () => nav.classList.toggle("solid", scrollY > 8), { passive: true });
 const dock = document.getElementById("dock"), hero = document.querySelector(".hero"), start = document.getElementById("start");
 let pastHero = false, atStart = false;
 const sync = () => dock.classList.toggle("on", pastHero && !atStart);
-new IntersectionObserver(([e]) => { pastHero = !e.isIntersecting; sync(); }).observe(hero);
-new IntersectionObserver(([e]) => { atStart = e.isIntersecting; sync(); }, { rootMargin: "0px 0px -20% 0px" }).observe(start);
+const hio = new IntersectionObserver(([e]) => { pastHero = !e.isIntersecting; sync(); });
+hio.observe(hero);
+const sio = new IntersectionObserver(([e]) => { atStart = e.isIntersecting; sync(); }, { rootMargin: "0px 0px -20% 0px" });
+sio.observe(start);
 
 /* Play the film only while it's on screen. */
 const v = document.querySelector(".film video");
-new IntersectionObserver(([e]) => { e.isIntersecting ? v.play().catch(()=>{}) : v.pause(); }, { threshold: .5 }).observe(v);
+const vio = new IntersectionObserver(([e]) => { e.isIntersecting ? v.play().catch(()=>{}) : v.pause(); }, { threshold: .5 });
+vio.observe(v);
+}
 </script>
 </body>
 </html>

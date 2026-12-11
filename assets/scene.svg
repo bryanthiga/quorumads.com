@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1D2766"/>
+      <stop offset="1" stop-color="#5468C9"/>
+    </linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E5A50"/>
+      <stop offset="1" stop-color="#1E3D3A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFD27A" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FFD27A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="480" fill="url(#sky)"/>
+  <!-- moon and a few stars -->
+  <circle cx="318" cy="78" r="20" fill="#F4EEDB"/>
+  <circle cx="310" cy="72" r="20" fill="#26307A" opacity=".18"/>
+  <g fill="#E9ECFF"><circle cx="60" cy="52" r="1.6"/><circle cx="148" cy="96" r="1.2"/><circle cx="212" cy="40" r="1.5"/><circle cx="372" cy="146" r="1.2"/><circle cx="34" cy="170" r="1.1"/><circle cx="254" cy="118" r="1"/></g>
+  <!-- far hills, paler and closer to the sky -->
+  <path d="M0 300 C70 262 130 270 200 286 C270 300 330 268 400 278 V480 H0Z" fill="#4558B0"/>
+  <path d="M0 330 C90 300 160 318 240 322 C310 326 350 308 400 312 V480 H0Z" fill="#33438E"/>
+  <!-- trees behind the house -->
+  <g fill="#24316F">
+    <circle cx="58" cy="300" r="40"/><circle cx="92" cy="276" r="34"/><circle cx="30" cy="268" r="28"/>
+    <rect x="62" y="300" width="10" height="70"/>
+    <circle cx="372" cy="300" r="30"/><circle cx="352" cy="278" r="24"/>
+  </g>
+  <!-- lawn -->
+  <path d="M0 392 C120 380 280 380 400 390 V480 H0Z" fill="url(#lawn)"/>
+  <g transform="translate(38 96) scale(.76)">
+  <!-- window glow on the lawn -->
+  <ellipse cx="196" cy="404" rx="150" ry="22" fill="url(#glow)"/>
+  <!-- house: side wall in shadow -->
+  <path d="M300 272 L346 254 L346 380 L300 398Z" fill="#8F8AAE"/>
+  <path d="M196 160 L238 146 L354 262 L312 278Z" fill="#2B2F47"/>
+  <!-- roof front, lit from the left -->
+  <path d="M84 278 L196 160 L312 278Z" fill="#424866"/>
+  <path d="M84 278 L196 160 L200 166 L94 278Z" fill="#5D6488"/>
+  <path d="M196 160 L312 278 L300 278 L196 172Z" fill="#30354F"/>
+  <!-- chimney -->
+  
+  <path d="M128 192 H150 V208.5 L128 231.5Z" fill="#2B2F47"/><rect x="125" y="186" width="28" height="8" rx="2" fill="#3A3F5C"/>
+  <!-- front wall -->
+  <rect x="100" y="272" width="200" height="126" fill="#E7E1D4"/>
+  <rect x="100" y="272" width="200" height="8" fill="#C9C2B4"/>
+  <!-- windows, lit -->
+  <g>
+    <circle cx="146" cy="318" r="46" fill="url(#glow)"/>
+    <circle cx="256" cy="318" r="46" fill="url(#glow)"/>
+    <rect x="124" y="298" width="44" height="40" rx="2" fill="#FFCB63"/>
+    <rect x="234" y="298" width="44" height="40" rx="2" fill="#FFCB63"/>
+    <path d="M146 298v40M124 318h44M256 298v40M234 318h44" stroke="#E7E1D4" stroke-width="3"/>
+    <rect x="124" y="298" width="44" height="40" rx="2" fill="none" stroke="#B9B1A1" stroke-width="3"/>
+    <rect x="234" y="298" width="44" height="40" rx="2" fill="none" stroke="#B9B1A1" stroke-width="3"/>
+  </g>
+  <!-- door and step -->
+  <rect x="182" y="326" width="38" height="72" rx="3" fill="#2B3FE0"/>
+  <circle cx="212" cy="364" r="2.4" fill="#FFCB63"/>
+  <rect x="174" y="396" width="54" height="6" rx="2" fill="#B9B1A1"/>
+  <!-- path to the door -->
+  <path d="M182 402 L220 402 L262 520 L138 520Z" fill="#7D8499" opacity=".55"/>
+  <!-- AC condenser beside the house -->
+  <ellipse cx="350" cy="414" rx="34" ry="6" fill="#152A2C" opacity=".6"/>
+  <path d="M318 366 L328 360 L382 360 L372 366Z" fill="#F3F4F8"/>
+  <path d="M372 366 L382 360 L382 404 L372 410Z" fill="#9EA4B8"/>
+  <rect x="318" y="366" width="54" height="44" rx="2" fill="#D9DCE6"/>
+  <circle cx="345" cy="388" r="15" fill="#4A4F66"/>
+  <circle cx="345" cy="388" r="15" fill="none" stroke="#C3C7D4" stroke-width="2"/>
+  <path d="M345 375v26M332 388h26M336 379l18 18M354 379l-18 18" stroke="#6A7089" stroke-width="2"/>
+  <circle cx="345" cy="388" r="3" fill="#C3C7D4"/>
+  <!-- shrubs in front -->
+  <g fill="#244B43"><circle cx="116" cy="398" r="16"/><circle cx="138" cy="402" r="12"/><circle cx="276" cy="400" r="14"/><circle cx="294" cy="404" r="10"/></g>
+  <g fill="#336457"><circle cx="112" cy="393" r="8"/><circle cx="272" cy="395" r="7"/></g>
+  </g>
+</svg>
