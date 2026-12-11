@@ -183,6 +183,58 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-bet
   footer{padding-bottom:34px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* trade switcher */
+.tradebar{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:28px calc(var(--pad)*-1) 0;padding:0 var(--pad) 4px;-webkit-overflow-scrolling:touch}
+.tradebar::-webkit-scrollbar{display:none}
+.tbtn{flex:0 0 auto;font:500 14px/1 var(--sans);color:var(--ink2);background:var(--panel);border:1px solid var(--line2);border-radius:999px;padding:12px 16px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.tbtn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.preview{display:grid;gap:26px;margin-top:30px;align-items:center}
+.phone{position:relative;width:min(270px,72vw);aspect-ratio:9/16;margin:0 auto;border-radius:30px;border:1px solid var(--line2);overflow:hidden;background:#0b0d18;box-shadow:0 40px 90px -40px rgba(127,139,245,.55)}
+.phone .bg{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 100%,var(--tc,#7F8BF5) 0%,transparent 62%),linear-gradient(180deg,#151a33,#07080f);opacity:.9;transition:background .5s}
+.phone .bar{position:absolute;top:14px;left:14px;right:14px;display:flex;gap:4px}
+.phone .bar i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.22);overflow:hidden}
+.phone .bar i b{display:block;height:100%;width:0;background:#fff}
+.phone .bar i.on b{animation:fill 2.6s linear forwards}
+.phone .bar i.done b{width:100%}
+@keyframes fill{to{width:100%}}
+.phone .who{position:absolute;top:30px;left:14px;display:flex;gap:8px;align-items:center;font:600 12px/1.2 var(--sans)}
+.phone .who span{width:26px;height:26px;border-radius:50%;background:var(--tc,#7F8BF5);display:grid;place-items:center;font:500 13px/1 var(--serif);color:#fff}
+.phone .who small{display:block;font:400 10px/1.2 var(--sans);color:rgba(255,255,255,.6)}
+.phone .hook{color:#fff;position:absolute;left:18px;right:18px;top:38%;font:400 34px/1.02 var(--serif);letter-spacing:-.01em;transition:opacity .35s,transform .35s}
+.phone .hook.out{opacity:0;transform:translateY(10px)}
+.phone .cta{position:absolute;left:14px;right:14px;bottom:16px;background:#fff;color:#0b0d18;border-radius:10px;text-align:center;font:600 13px/1 var(--sans);padding:12px}
+.phone .tagx{position:absolute;right:12px;top:62px;font:500 9px/1 var(--mono);letter-spacing:.12em;color:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.3);border-radius:4px;padding:4px 6px}
+.pnote h3{font:400 30px/1.08 var(--serif);margin-bottom:12px}
+.pnote p{color:var(--ink2);font-size:15.5px}
+.pnote .best{margin-top:16px;border-left:2px solid var(--green);padding:4px 0 4px 14px;font-size:15px;color:var(--ink)}
+.pnote .best b{display:block;font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin-bottom:8px}
+
+/* estimator */
+.est{margin-top:30px;background:var(--panel);border:1px solid var(--line2);border-radius:22px;padding:24px}
+.est label{display:block;font:500 11.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin-bottom:12px}
+.est select{width:100%;appearance:none;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23A4A7BA' stroke-width='1.6'/%3E%3C/svg%3E") right 16px center/12px no-repeat;color:var(--ink);border:1px solid var(--line2);border-radius:12px;padding:14px 40px 14px 14px;font:400 16px/1 var(--sans)}
+.est .row2{margin-top:22px}
+.est .bud{display:flex;justify-content:space-between;align-items:baseline}
+.est .bud output{font:400 34px/1 var(--serif)}
+.est input[type=range]{width:100%;margin-top:14px;accent-color:var(--lav)}
+.est .out{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.est .cell{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px}
+.est .cell small{display:block;font:500 10.5px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.est .cell b{display:block;font:400 30px/1.1 var(--serif);margin-top:8px;font-weight:400}
+.est .cell.wide{grid-column:1/-1}
+.est .cell.hl b{color:var(--lav)}
+.est .why{margin-top:16px;font-size:14.5px;color:var(--ink2)}
+.est .src{margin-top:14px}
+.est .src a{color:var(--ink2)}
+@media (min-width:760px){
+  .tradebar{margin:32px 0 0;padding:0;flex-wrap:wrap}
+  .preview{grid-template-columns:300px 1fr;gap:56px}
+  .phone{width:300px;margin:0}
+  .est{padding:34px}
+  .est .out{grid-template-columns:repeat(4,1fr)}
+  .est .cell.wide{grid-column:auto}
+}
 </style>
 </head>
 <body>
@@ -201,7 +253,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-bet
 <!-- 1. HERO: offer headline, chips, subhead, price, form, reassurance -->
 <section class="hero">
   <div class="wrap">
-    <h1 class="h1">Facebook ads for your trade, <em>made before you pay.</em></h1>
+    <h1 class="h1">Facebook ads for your <span data-tnoun>trade</span>, <em>made before you pay.</em></h1>
     <div class="chips">
       <span class="chip"><i>●</i>Video ads</span>
       <span class="chip"><i>●</i>Checked by a person</span>
@@ -210,12 +262,42 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-bet
     <p class="sub">Send your website. We make a real 15-second video ad from your own photos and services and email it to you. If you like it, we run ads like it every month. If not, keep it anyway.</p>
     <p class="price-line">Then from <b data-price="starter">$199</b> a month<small>No setup fee. No contract. Ad spend goes on your own card.</small></p>
     <form class="form js-form" novalidate>
-      <label class="field"><span>www.</span><input name="site" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" aria-label="Your website"></label>
+      <label class="field"><span>www.</span><input name="trade" type="hidden" value=""><input name="site" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" aria-label="Your website"></label>
       <button class="btn big" type="submit">Make my free ad</button>
       <p class="msg" role="alert"></p>
     </form>
     <div class="thanks" role="status"></div>
     <div class="reassure"><span>No call needed</span><span>No card</span><span>Yours to keep</span></div>
+  </div>
+</section>
+
+<!-- 1b. PICK YOUR TRADE: switches the page to their trade and shows example hooks -->
+<section id="trade">
+  <div class="wrap">
+    <span class="k">Pick your trade</span>
+    <h2 class="h2">See what your ad <em>could open with.</em></h2>
+    <div class="tradebar" role="group" aria-label="Your trade">
+      <button class="tbtn" type="button" data-t="hvac" aria-pressed="true">HVAC</button>
+      <button class="tbtn" type="button" data-t="plumbing" aria-pressed="false">Plumbing</button>
+      <button class="tbtn" type="button" data-t="roofing" aria-pressed="false">Roofing</button>
+      <button class="tbtn" type="button" data-t="electrical" aria-pressed="false">Electrical</button>
+      <button class="tbtn" type="button" data-t="landscaping" aria-pressed="false">Landscaping</button>
+    </div>
+    <div class="preview">
+      <div class="phone" aria-hidden="true">
+        <div class="bg"></div>
+        <div class="bar"><i><b></b></i><i><b></b></i><i><b></b></i></div>
+        <div class="who"><span>Y</span><div>Your Company<small>Sponsored</small></div></div>
+        <div class="tagx">EXAMPLE</div>
+        <div class="hook"></div>
+        <div class="cta">Call now</div>
+      </div>
+      <div class="pnote">
+        <h3 data-tline></h3>
+        <p>These are example openers. Your real ad uses your own photos, services and town, and we only say what your website already says.</p>
+        <div class="best"><b>Where Facebook pays off for you</b><span data-tbest></span></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -273,6 +355,38 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-bet
       <div class="row us"><div><b>Quorum Starter</b><small>Ads made, checked and run for you</small></div><span data-price="starter-mo">$199/mo</span></div>
     </div>
     <p class="fine src">Typical published price ranges for managed Meta ads and ad tools, 2026. Ad spend is separate in every case.</p>
+  </div>
+</section>
+
+<!-- 4b. HONEST ESTIMATE -->
+<section id="estimate">
+  <div class="wrap">
+    <span class="k">Run the numbers</span>
+    <h2 class="h2">What a budget usually buys, <em>honestly.</em></h2>
+    <p class="sub">Published 2026 cost-per-lead ranges for your trade, turned into a monthly range. It's an estimate, not a promise: your town, season and offer move it.</p>
+    <div class="est">
+      <label for="estTrade">Your trade</label>
+      <select id="estTrade">
+        <option value="hvac">HVAC (repairs and service)</option>
+        <option value="hvacInstall">HVAC (new systems)</option>
+        <option value="plumbing">Plumbing</option>
+        <option value="roofing">Roofing</option>
+        <option value="electrical">Electrical</option>
+        <option value="landscaping">Landscaping</option>
+      </select>
+      <div class="row2">
+        <div class="bud"><label for="estBud" style="margin:0">Daily ad budget</label><output id="estBudOut">$15/day</output></div>
+        <input id="estBud" type="range" min="10" max="60" step="5" value="15">
+      </div>
+      <div class="out">
+        <div class="cell"><small>Ad spend / month</small><b id="oSpend"></b></div>
+        <div class="cell hl"><small>Likely leads / month</small><b id="oLeads"></b></div>
+        <div class="cell"><small>Cost per lead</small><b id="oCpl"></b></div>
+        <div class="cell"><small>All-in / month with Starter</small><b id="oAll"></b></div>
+      </div>
+      <p class="why" id="oWhy"></p>
+      <p class="fine src">Cost-per-lead ranges from <a href="https://bluegridmedia.com/meta-ads-statistics-home-service-contractors" target="_blank" rel="noopener">Bluegrid Media's 2026 trade benchmarks</a> (multiple sources incl. LocaliQ). A lead is someone asking for a quote, not a booked job.</p>
+    </div>
   </div>
 </section>
 
@@ -385,7 +499,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-bet
     <h2 class="h2">Send your website. <em>See your ad.</em></h2>
     <p class="sub">We'll email you a finished 15-second video built from your business. No call, no card.</p>
     <form class="form js-form" novalidate>
-      <label class="field"><span>www.</span><input name="site" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" aria-label="Your website"></label>
+      <label class="field"><span>www.</span><input name="trade" type="hidden" value=""><input name="site" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" aria-label="Your website"></label>
       <label class="field"><span>@</span><input name="email" type="email" autocomplete="email" placeholder="you@yourbusiness.com" aria-label="Your email"></label>
       <button class="btn big" type="submit">Make my free ad</button>
       <p class="msg" role="alert"></p>
@@ -410,6 +524,71 @@ document.querySelectorAll("[data-price]").forEach(el => {
   if (k === "starter-mo") el.textContent = "$" + PRICES.starter + "/mo";
 });
 
+
+/* Trade data: example hooks (ours, generic), where Meta pays off, and published CPL ranges. */
+const TRADES = {
+  hvac:        { noun:"HVAC company", line:"HVAC: replacements win on Facebook.", color:"#E0574F",
+                 hooks:["How old is your furnace, really?","See what a new system costs before anyone visits.","Shop for AC now, not in July."],
+                 best:"New systems and replacements. People plan those, and a $4,000+ job covers months of ads. Emergency repairs usually come from Google." },
+  plumbing:    { noun:"plumbing company", line:"Plumbing: sell the planned jobs.", color:"#3C8DDE",
+                 hooks:["Water heater over 10 years old?","Know the price before anyone touches a pipe.","That slow drain is telling you something."],
+                 best:"Water heaters, repipes and sewer lines. Emergency drain calls rarely pay back on Facebook; Google does those better." },
+  roofing:     { noun:"roofing company", line:"Roofing: the age of the roof is the hook.", color:"#D98B3A",
+                 hooks:["Is your roof older than your car?","A new roof without waiting for a storm.","See your roof price before the sales visit."],
+                 best:"Retail replacements. One $8,000+ roof can cover many months of ads, even with lower close rates." },
+  electrical:  { noun:"electrical company", line:"Electrical: upgrades, not outlets.", color:"#E2C044",
+                 hooks:["Breaker trips every time the microwave runs?","Is your panel older than you are?","EV charger at home, done properly."],
+                 best:"Panel upgrades, EV chargers and generators. Small service calls are cheaper to win from Google." },
+  landscaping: { noun:"landscaping company", line:"Landscaping: before and after sells.", color:"#3DBE6E",
+                 hooks:["Your yard, before and after.","Spring books up fast. Get on the list.","One flat price for the whole season."],
+                 best:"Seasonal contracts and big installs. Before-and-after photos are the strongest ads in this trade." }
+};
+const CPL = { hvac:[30,75], hvacInstall:[40,120], plumbing:[40,80], roofing:[50,150], electrical:[35,70], landscaping:[25,60] };
+
+const phone = document.querySelector(".phone"), hookEl = phone.querySelector(".hook"), bars = [...phone.querySelectorAll(".bar i")];
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let cur = "hvac", hi = 0, timer = null;
+function showHook(i){
+  const hs = TRADES[cur].hooks; hi = i % hs.length;
+  bars.forEach((b,j)=>{ b.className = j<hi ? "done" : j===hi ? "" : ""; });
+  hookEl.classList.add("out");
+  setTimeout(()=>{ hookEl.textContent = hs[hi]; hookEl.classList.remove("out"); void bars[hi].offsetWidth; bars[hi].className = reduce ? "done" : "on"; }, reduce ? 0 : 300);
+}
+function cycle(){ clearInterval(timer); showHook(0); if (!reduce) timer = setInterval(()=>showHook(hi+1), 2600); }
+function setTrade(t, fromSelect){
+  cur = t; const d = TRADES[t];
+  document.querySelectorAll(".tbtn").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.t===t)));
+  document.querySelectorAll("[data-tnoun]").forEach(e=>e.textContent = d.noun);
+  document.querySelector("[data-tline]").textContent = d.line;
+  document.querySelector("[data-tbest]").textContent = d.best;
+  phone.style.setProperty("--tc", d.color);
+  document.querySelectorAll('input[name="trade"]').forEach(i=>i.value = d.noun);
+  if (!fromSelect) { const sel = document.getElementById("estTrade"); sel.value = t; estimate(); }
+  cycle();
+}
+document.querySelectorAll(".tbtn").forEach(b=>b.addEventListener("click", ()=>setTrade(b.dataset.t)));
+
+/* Honest estimate */
+const money = n => "$" + Math.round(n).toLocaleString();
+function estimate(){
+  const t = document.getElementById("estTrade").value, bud = +document.getElementById("estBud").value;
+  const [lo, hiC] = CPL[t], spend = bud * 30.4;
+  document.getElementById("estBudOut").textContent = "$" + bud + "/day";
+  document.getElementById("oSpend").textContent = money(spend);
+  const a = Math.max(1, Math.floor(spend / hiC)), b = Math.max(1, Math.round(spend / lo));
+  document.getElementById("oLeads").textContent = a === b ? String(a) : a + "–" + b;
+  document.getElementById("oCpl").textContent = "$" + lo + "–" + hiC;
+  document.getElementById("oAll").textContent = money(spend + PRICES.starter);
+  const key = t === "hvacInstall" ? "hvac" : t;
+  document.getElementById("oWhy").textContent = "Best use: " + TRADES[key].best;
+}
+document.getElementById("estTrade").addEventListener("change", e=>{ const t = e.target.value; if (TRADES[t]) setTrade(t, true); else if (t==="hvacInstall") setTrade("hvac", true); estimate(); });
+document.getElementById("estBud").addEventListener("input", estimate);
+new IntersectionObserver(([e])=>{ if (!e.isIntersecting) { clearInterval(timer); timer = null; } else if (!timer) cycle(); }).observe(phone);
+const qt = new URLSearchParams(location.search).get("t");
+setTrade(TRADES[qt] ? qt : "hvac");
+estimate();
+
 /* Form opens an email to Quorum with the website filled in. */
 const CONTACT_EMAIL = "hello@quorumads.com";
 const THANKS = `<h3>Almost there. Hit send in your email app.</h3>
@@ -428,7 +607,7 @@ document.querySelectorAll(".js-form").forEach(form => {
     form.classList.toggle("err", !!err);
     msg.textContent = err;
     if (err) return;
-    const body = "Website: " + site + (data.email ? "\nEmail: " + data.email.trim() : "") + "\n\nPlease make my free sample ad.";
+    const body = "Website: " + site + (data.trade ? "\nTrade: " + data.trade : "") + (data.email ? "\nEmail: " + data.email.trim() : "") + "\n\nPlease make my free sample ad.";
     location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("Free sample ad") + "&body=" + encodeURIComponent(body);
     const box = form.parentElement;
     box.querySelector(".thanks").innerHTML = THANKS;
