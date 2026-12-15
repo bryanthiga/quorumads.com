@@ -366,3 +366,7 @@ input[type=range]{width:100%;accent-color:var(--blue);height:32px}
 .vsteps .ic svg{width:22px;height:22px}
 .vsteps h3{font-size:18px;margin-bottom:2px}
 .vsteps p{color:var(--ink2);font-size:15.5px}
+
+.plan .pr s{font-size:.5em;font-weight:600;color:var(--muted);text-decoration-thickness:2px;margin-right:4px}
+.plan.main .pr s{color:inherit;opacity:.6}
+.plan .fr{margin:6px 0 0;font-size:14px;opacity:.85}
