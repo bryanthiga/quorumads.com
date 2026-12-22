@@ -370,3 +370,76 @@ input[type=range]{width:100%;accent-color:var(--blue);height:32px}
 .plan .pr s{font-size:.5em;font-weight:600;color:var(--muted);text-decoration-thickness:2px;margin-right:4px}
 .plan.main .pr s{color:inherit;opacity:.6}
 .plan .fr{margin:6px 0 0;font-size:14px;opacity:.85}
+
+
+/* Homepage offer */
+.home-hero{
+  background:linear-gradient(118deg,#FAF8F2 0%,var(--bg) 67%,#EEEDF8 100%);
+  padding:clamp(48px,7vw,108px) 0;
+}
+.home-hero-grid{
+  display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr);
+  align-items:center;gap:clamp(32px,6vw,88px)
+}
+.home-offer{display:grid;gap:23px}
+.home-offer h1{font-size:clamp(40px,5.5vw,72px);line-height:.99;letter-spacing:-.048em;text-wrap:initial}
+.home-offer h1 span{display:block;color:var(--blue-d);margin-top:12px}
+.home-offer .lead{max-width:42ch}
+.home-offer .form-fine{margin-top:7px}
+.home-hero .msg:empty,.home-close .msg:empty{display:none}
+.brand-panel{
+  position:relative;isolation:isolate;min-height:400px;aspect-ratio:1/1;overflow:hidden;
+  border-radius:24px;background:
+    repeating-linear-gradient(0deg,transparent 0 31px,#BCC7FF12 31px 32px),
+    repeating-linear-gradient(90deg,transparent 0 31px,#BCC7FF12 31px 32px),
+    radial-gradient(ellipse at 71% 27%,#354AD6 0%,transparent 60%),
+    linear-gradient(132deg,#121736 11%,#202D88 100%);
+  box-shadow:0 28px 50px -37px #0E1330B8;
+}
+.brand-emblem{
+  position:absolute;left:50%;top:50%;width:47%;aspect-ratio:1;
+  transform:translate(-54%,-53%);border:clamp(19px,3.2vw,39px) solid #F3F4FF;
+  border-radius:50%;box-shadow:0 12px 55px #050B4F38;
+}
+.brand-emblem::after{
+  content:"";position:absolute;width:61%;height:27%;right:-43%;bottom:-19%;
+  background:#F3F4FF;border-radius:999px;transform:rotate(46deg);
+}
+@media (prefers-reduced-motion:no-preference){.pixel-mark{cursor:pointer}}
+.pixel-mark{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.brand-panel.is-rendered .brand-emblem{visibility:hidden}
+.mark-replay{
+  position:absolute;right:15px;bottom:15px;min-width:44px;min-height:44px;
+  display:grid;place-items:center;padding:0;border:1px solid #CDD6FF55;
+  border-radius:50%;background:#101738B5;color:#F3F4FF;cursor:pointer;
+  font:22px/1 var(--body)
+}
+.mark-replay[hidden]{display:none}
+.mark-replay:hover{background:#3449A1}
+.mark-replay:focus-visible{outline:3px solid #AEBBFF;outline-offset:3px}
+.home-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 40px}
+.home-steps li{border-bottom:1px solid var(--line)}
+.home-close{
+  padding:clamp(64px,8vw,116px) 0;text-align:center;color:#fff;
+  background:radial-gradient(ellipse at right top,#25378F,var(--deep) 64%);
+}
+.home-close .wrap{display:grid;justify-items:center;gap:18px}
+.home-close .lead,.home-close .note{color:#D8DDFA}
+.home-close form{width:min(580px,100%)}
+.home-close .note{margin-top:14px}
+.home-close .note a{color:#FFF}
+@media(max-width:950px){
+  .home-hero-grid{grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);gap:30px}
+  .brand-panel{min-height:290px}
+}
+@media(max-width:760px){
+  .home-hero{padding:44px 0 56px}
+  .home-hero-grid{grid-template-columns:1fr;gap:28px}
+  .home-offer{gap:18px}
+  .home-offer h1{font-size:clamp(37px,9vw,51px)}
+  .brand-panel{min-height:0;aspect-ratio:5/4;border-radius:18px}
+  .home-steps{grid-template-columns:1fr;gap:0}
+}
+/* The pixel Q is for wide screens. On phones it was cut off and repeated the logo. */
+@media(max-width:950px){.brand-panel{min-height:0}}
+@media(max-width:760px){.brand-panel{display:none}.home-hero{padding:40px 0 44px}}
